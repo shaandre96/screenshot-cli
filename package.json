@@ -1,0 +1,31 @@
+{
+  "name": "screenshot-cli",
+  "version": "1.0.0",
+  "description": "Capture consistent, retina-quality screenshots of one or more live sites from the command line.",
+  "type": "module",
+  "bin": {
+    "screenshot-cli": "./bin/screenshot.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "start": "node bin/screenshot.js",
+    "postinstall": "playwright install chromium"
+  },
+  "keywords": [
+    "screenshot",
+    "playwright",
+    "cli",
+    "webshot",
+    "headless-browser"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
